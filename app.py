@@ -9,7 +9,7 @@ app = Flask(__name__, static_folder='static', static_url_path='')
 @app.route('/api/hello')
 def hello():
     return jsonify({
-        'message': 'Hello from Acad backend!',
+        'message': 'Hello from pyyyyyy backend!',
         'time':    datetime.utcnow().isoformat() + 'Z',
         'runtime': f'Python {sys.version.split()[0]}',
     })
